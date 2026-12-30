@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="description" content="하루에 한 가지씩, 배우고 일하고 겨루는 작은 3D 섬 이야기" />
+    <meta name="theme-color" content="#f6dca2" />
+    <title>네빛 등대 — Island Quest 3D</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three/three.module.js" } }
+    </script>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="view" aria-label="섬 화면"></canvas>
+      <canvas id="overlay"></canvas>
+      <p id="note" role="status">섬을 빚는 중…</p>
+    </main>
+    <script type="module" src="./src/app/main.js"></script>
+  </body>
+</html>
