@@ -1,0 +1,17 @@
+{
+  "order": ["wave", "ember", "sprout", "gale"],
+  "beats": { "wave": "ember", "ember": "sprout", "sprout": "gale", "gale": "wave" },
+  "mult": { "strong": 1.6, "weak": 0.65, "same": 0.85, "even": 1 },
+  "info": {
+    "ember": { "name": "불씨", "skill": "might", "color": "#ff8a3c", "why": "불씨는 새싹을 태워요" },
+    "wave": { "name": "물결", "skill": "lore", "color": "#3fb6e8", "why": "물결은 불씨를 꺼요" },
+    "sprout": { "name": "새싹", "skill": "craft", "color": "#7ccb4e", "why": "새싹 숲은 바람을 막아요" },
+    "gale": { "name": "바람", "skill": "heart", "color": "#d9c7ff", "why": "바람은 물결을 밀어내요" }
+  },
+  "spells": {
+    "ember": { "name": "불씨 던지기", "base": 11, "speed": 11, "radius": 0.34, "cooldown": 24, "mana": 14, "life": 34, "burn": 3 },
+    "wave": { "name": "물결 밀기", "base": 10, "speed": 8, "radius": 0.62, "cooldown": 30, "mana": 15, "life": 40, "push": 1.6 },
+    "sprout": { "name": "새싹 콩알", "base": 9, "speed": 7.5, "radius": 0.36, "cooldown": 26, "mana": 13, "life": 52, "homing": 0.16, "leech": 0.18 },
+    "gale": { "name": "바람 고리", "base": 8, "speed": 13, "radius": 0.5, "cooldown": 20, "mana": 12, "life": 26, "pierce": 3 }
+  }
+}

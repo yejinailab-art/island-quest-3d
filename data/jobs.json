@@ -1,0 +1,5 @@
+{
+  "bakery": { "name": "빵 굽기", "place": "bakery", "boss": "bori", "pay": [26, 34], "energy": 17, "skill": "might" },
+  "farm": { "name": "밭일", "place": "farm", "boss": "dallae", "pay": [22, 30], "energy": 15, "skill": "craft" },
+  "pier": { "name": "짐 나르기", "place": "pier", "boss": "yeoul", "pay": [30, 40], "energy": 21, "skill": "heart" }
+}

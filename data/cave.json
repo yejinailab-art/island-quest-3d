@@ -1,0 +1,9 @@
+{
+  "floors": [
+    { "name": "이끼 굴", "waves": [["nuknuk", "nuknuk"], ["geueul", "nuknuk"]], "coins": [20, 28], "shards": 1, "scale": 1 },
+    { "name": "그을음 굴", "waves": [["geueul", "geueul"], ["deong", "geueul", "holssi"]], "coins": [30, 40], "shards": 2, "scale": 2.4 },
+    { "name": "홀씨 굴", "waves": [["holssi", "holssi", "deong"], ["nuknuk", "deong", "geueul"]], "coins": [42, 54], "shards": 3, "scale": 3.8 },
+    { "name": "메아리 방", "waves": [["holssi", "nuknuk"], ["mearibawi"]], "coins": [60, 80], "shards": 5, "scale": 4.6 }
+  ],
+  "energy": 22
+}

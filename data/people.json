@@ -1,0 +1,16 @@
+{
+  "naru": { "name": "나루", "role": "꼬마 등지기" },
+  "moram": { "name": "모람 할머니", "role": "등대지기", "home": "lighthouse", "route": ["lighthouse", "plaza", "library"] },
+  "garam": { "name": "가람 사범", "role": "도장 주인", "home": "dojo", "route": ["dojo", "plaza", "farm"] },
+  "solmi": { "name": "솔미", "role": "책방지기", "home": "library", "route": ["library", "plaza", "garden"] },
+  "dure": { "name": "두레", "role": "공방 목수", "home": "workshop", "route": ["workshop", "shop", "plaza"] },
+  "hanui": { "name": "하늬", "role": "노래꾼", "home": "garden", "route": ["garden", "plaza", "arena"] },
+  "bori": { "name": "보리", "role": "빵집 주인", "home": "bakery", "route": ["bakery", "plaza", "pier"] },
+  "dallae": { "name": "달래", "role": "밭 지킴이", "home": "farm", "route": ["farm", "bakery", "plaza"] },
+  "yeoul": { "name": "여울", "role": "뱃사람", "home": "pier", "route": ["pier", "plaza", "shop"] },
+  "chadol": { "name": "차돌", "role": "가게 주인", "home": "shop", "route": ["shop", "plaza"] },
+  "ipsae": { "name": "잎새", "role": "초록 등불 지기" },
+  "sosori": { "name": "소소리", "role": "보라 등불 지기" },
+  "bulti": { "name": "불티", "role": "주황 등불 지기" },
+  "neoul": { "name": "너울", "role": "파랑 등불 지기" }
+}

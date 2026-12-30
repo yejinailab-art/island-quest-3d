@@ -1,0 +1,6 @@
+[
+  { "id": "ipsae", "name": "잎새", "element": "sprout", "second": "sprout", "hp": 460, "guard": 0, "atk": 28, "speed": 2.8, "tempo": 34, "lead": 0.6, "prize": 80, "light": "초록 등불" },
+  { "id": "sosori", "name": "소소리", "element": "gale", "second": "sprout", "hp": 840, "guard": 10, "atk": 38, "speed": 3.4, "tempo": 28, "lead": 0.7, "prize": 110, "light": "보라 등불" },
+  { "id": "bulti", "name": "불티", "element": "ember", "second": "gale", "hp": 1260, "guard": 20, "atk": 56, "speed": 3.5, "tempo": 25, "lead": 0.8, "prize": 140, "light": "주황 등불" },
+  { "id": "neoul", "name": "너울", "element": "wave", "second": "ember", "hp": 1600, "guard": 30, "atk": 60, "speed": 3.6, "tempo": 22, "lead": 0.9, "prize": 200, "light": "파랑 등불" }
+]

@@ -1,0 +1,6 @@
+{
+  "might": { "name": "힘", "place": "dojo", "mentor": "garam", "element": "ember", "lesson": "나무 기둥 백 번 두드리기", "perk": "체력이 늘어요" },
+  "lore": { "name": "지혜", "place": "library", "mentor": "solmi", "element": "wave", "lesson": "물길 책 베껴 쓰기", "perk": "기운이 빨리 차요" },
+  "craft": { "name": "손재주", "place": "workshop", "mentor": "dure", "element": "sprout", "lesson": "나뭇결 따라 깎기", "perk": "덜 다쳐요" },
+  "heart": { "name": "마음", "place": "garden", "mentor": "hanui", "element": "gale", "lesson": "바람개비 언덕 노래", "perk": "급소를 잘 맞혀요" }
+}

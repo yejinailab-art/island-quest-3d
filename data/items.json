@@ -1,0 +1,12 @@
+{
+  "lunch": { "name": "보리 도시락", "kind": "food", "price": 24, "energy": 34, "desc": "기력 +34. 바로 먹어요." },
+  "salve": { "name": "쑥 물약", "kind": "potion", "price": 20, "heal": 0.35, "max": 3, "desc": "싸우다 체력 35% 회복. 최대 3개." },
+  "notebook": { "name": "꼼꼼 공책", "kind": "gear", "price": 90, "study": 0.12, "desc": "배울 때 12% 더 늘어요." },
+  "boots": { "name": "통통 장화", "kind": "gear", "price": 80, "speed": 0.1, "desc": "싸울 때 10% 빨라요." },
+  "cloak": { "name": "두툼 망토", "kind": "gear", "price": 110, "guard": 16, "desc": "받는 피해가 줄어요." },
+  "charm_ember": { "name": "불씨 부적", "kind": "gear", "price": 70, "shards": 3, "power": { "ember": 12 }, "desc": "불씨 힘 +12" },
+  "charm_wave": { "name": "물결 부적", "kind": "gear", "price": 70, "shards": 3, "power": { "wave": 12 }, "desc": "물결 힘 +12" },
+  "charm_sprout": { "name": "새싹 부적", "kind": "gear", "price": 70, "shards": 3, "power": { "sprout": 12 }, "desc": "새싹 힘 +12" },
+  "charm_gale": { "name": "바람 부적", "kind": "gear", "price": 70, "shards": 3, "power": { "gale": 12 }, "desc": "바람 힘 +12" },
+  "bigcore": { "name": "큰 등불심지", "kind": "gear", "price": 160, "shards": 8, "hp": 40, "desc": "최대 체력 +40" }
+}
