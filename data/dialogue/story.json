@@ -1,0 +1,47 @@
+[
+  { "id": "prologue", "trigger": "start", "set": ["met_moram"], "start": "a", "nodes": {
+    "a": { "who": "moram", "text": "왔구나, 나루야! 배 타느라 고생했다.", "next": "b" },
+    "b": { "who": "naru", "text": "할머니, 등대 불이 왜 꺼져 있어요?", "next": "c" },
+    "c": { "who": "moram", "text": "네빛 등대엔 등불이 넷 있어야 해. 지금은 네 지기가 하나씩 들고 있지.", "next": "d" },
+    "d": { "who": "moram", "text": "스무여드레마다 지기가 한 명씩 온단다. 겨루기에서 이기면 등불을 돌려줄 거야.", "next": "e" },
+    "e": { "who": "naru", "text": "그럼 저, 매일 한 가지씩 배울래요!", "next": null }
+  } },
+  { "id": "arrive_ipsae", "trigger": "rival:ipsae", "start": "a", "nodes": {
+    "a": { "who": "ipsae", "text": "안녕, 네가 새 등지기야? 내 콩알 맛 좀 볼래?", "next": "b" },
+    "b": { "who": "naru", "text": "새싹엔 불씨지! 겨루기 마당에서 보자.", "next": null }
+  } },
+  { "id": "arrive_sosori", "trigger": "rival:sosori", "start": "a", "nodes": {
+    "a": { "who": "sosori", "text": "휘이— 난 잡히지 않아. 바람이니까.", "next": "b" },
+    "b": { "who": "naru", "text": "숲은 바람을 막는댔어. 새싹을 키워 왔지.", "next": null }
+  } },
+  { "id": "arrive_bulti", "trigger": "rival:bulti", "start": "a", "nodes": {
+    "a": { "who": "bulti", "text": "이글이글! 내 등불은 뜨거워서 못 만질걸?", "next": "b" },
+    "b": { "who": "naru", "text": "지혜 책방에서 물길을 잔뜩 배웠거든.", "next": null }
+  } },
+  { "id": "arrive_neoul", "trigger": "rival:neoul", "start": "a", "nodes": {
+    "a": { "who": "neoul", "text": "바다는 서두르지 않아. 마지막 등불, 가져갈 수 있겠니?", "next": "b" },
+    "b": { "who": "naru", "text": "마음을 담은 바람이라면, 바다도 움직여요.", "next": null }
+  } },
+  { "id": "win_ipsae", "trigger": "win:ipsae", "give": { "coins": 20 }, "start": "a", "nodes": {
+    "a": { "who": "ipsae", "text": "졌다! 초록 등불, 약속대로 돌려줄게.", "next": "b" },
+    "b": { "who": "moram", "text": "등대에 한 줄기 불이 켜졌구나.", "next": null }
+  } },
+  { "id": "win_sosori", "trigger": "win:sosori", "give": { "coins": 20 }, "start": "a", "nodes": {
+    "a": { "who": "sosori", "text": "하하, 멈춰 서 보니 섬이 참 예쁘네. 자, 보라 등불.", "next": null }
+  } },
+  { "id": "win_bulti", "trigger": "win:bulti", "give": { "coins": 20 }, "start": "a", "nodes": {
+    "a": { "who": "bulti", "text": "으아, 시원하게 졌다! 주황 등불은 네 거야.", "next": null }
+  } },
+  { "id": "win_neoul", "trigger": "win:neoul", "start": "a", "nodes": {
+    "a": { "who": "neoul", "text": "잔잔해졌어. 이제 바다가 길을 잃지 않겠구나.", "next": "b" },
+    "b": { "who": "moram", "text": "나루야, 올라가자. 네가 불을 켜렴.", "next": null }
+  } },
+  { "id": "lose_any", "trigger": "lose", "start": "a", "nodes": {
+    "a": { "who": "moram", "text": "괜찮다. 지기는 기다려 준단다. 푹 쉬고 다시 해 보자.", "next": null }
+  } },
+  { "id": "ending", "trigger": "ending", "start": "a", "nodes": {
+    "a": { "who": "moram", "text": "하나, 둘, 셋, 넷. 네 빛이 다 모였구나.", "next": "b" },
+    "b": { "who": "naru", "text": "저기 봐요! 먼 배들이 돌아오고 있어요.", "next": "c" },
+    "c": { "who": "moram", "text": "오늘부터 네가 이 섬의 등지기란다.", "next": null }
+  } }
+]

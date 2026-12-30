@@ -1,0 +1,72 @@
+[
+  { "id": "bori_first", "npc": "bori", "when": { "notFlag": "met_bori" }, "set": ["met_bori"], "give": { "item": "lunch" }, "start": "a", "nodes": {
+    "a": { "who": "bori", "text": "어서 와! 갓 구운 빵 냄새 맡고 왔구나?", "next": "b" },
+    "b": { "who": "naru", "text": "배에서부터 냄새가 났어요!", "next": "c" },
+    "c": { "who": "bori", "text": "도시락 하나 챙겨 가. 일손 필요하면 빵 굽기도 맡길게.", "next": null }
+  } },
+  { "id": "bori_night", "npc": "bori", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "bori", "text": "밤에도 불 켜진 창이 있으면 마음이 놓이지?", "next": "b" },
+    "b": { "who": "bori", "text": "등대도 곧 그렇게 될 거야.", "choices": [
+      { "text": "제가 꼭 켤게요!", "next": "c", "bond": 2 },
+      { "text": "빵 하나만 더요.", "next": "d", "bond": 1 }
+    ] },
+    "c": { "who": "bori", "text": "좋아, 그 눈빛이야. 내일 빵은 등대 모양으로!", "next": null },
+    "d": { "who": "bori", "text": "하하! 솔직해서 좋다.", "next": null }
+  } },
+  { "id": "garam_first", "npc": "garam", "when": { "notFlag": "met_garam" }, "set": ["met_garam"], "start": "a", "nodes": {
+    "a": { "who": "garam", "text": "흠! 어깨에 힘이 너무 들어갔군.", "next": "b" },
+    "b": { "who": "garam", "text": "기둥을 백 번 두드리면 불씨가 손에 익는다. 언제든 와라.", "next": null }
+  } },
+  { "id": "garam_tip", "npc": "garam", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "garam", "text": "상대가 번쩍 빛나면 구르거라. 구르는 동안엔 맞지 않는다.", "next": null }
+  } },
+  { "id": "solmi_first", "npc": "solmi", "when": { "notFlag": "met_solmi" }, "set": ["met_solmi"], "start": "a", "nodes": {
+    "a": { "who": "solmi", "text": "쉿, 책들이 낮잠 자는 중이야.", "next": "b" },
+    "b": { "who": "solmi", "text": "네 가지 힘은 둥글게 이어져. 물결, 불씨, 새싹, 바람, 다시 물결.", "next": "c" },
+    "c": { "who": "naru", "text": "앞에 있는 게 뒤에 있는 걸 이기는 거죠?", "next": null }
+  } },
+  { "id": "solmi_tip", "npc": "solmi", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "solmi", "text": "마지막에 쓴 힘이 네 몸을 감싸. 맞을 때도 상성이 있다는 뜻이야.", "next": null }
+  } },
+  { "id": "dure_first", "npc": "dure", "when": { "notFlag": "met_dure" }, "set": ["met_dure"], "start": "a", "nodes": {
+    "a": { "who": "dure", "text": "뚝딱! 아, 손님이네. 이 의자 앉아 볼래? 아직 다리가 셋이야.", "next": "b" },
+    "b": { "who": "dure", "text": "손재주가 좋아지면 막는 법도 알게 돼.", "next": null }
+  } },
+  { "id": "dure_tip", "npc": "dure", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "dure", "text": "굴에서 빛조각을 주워 오면 차돌네 부적이 돼.", "next": null }
+  } },
+  { "id": "hanui_first", "npc": "hanui", "when": { "notFlag": "met_hanui" }, "set": ["met_hanui"], "start": "a", "nodes": {
+    "a": { "who": "hanui", "text": "라라— 바람개비가 네 이름을 부르던걸? 나, 루, 하고.", "next": "b" },
+    "b": { "who": "naru", "text": "바람도 말을 해요?", "next": "c" },
+    "c": { "who": "hanui", "text": "마음으로 들으면. 언덕에서 같이 연습하자.", "next": null }
+  } },
+  { "id": "hanui_tip", "npc": "hanui", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "hanui", "text": "쉬는 날도 노래의 한 박자야. 너무 지치면 배운 게 남지 않아.", "next": null }
+  } },
+  { "id": "dallae_first", "npc": "dallae", "when": { "notFlag": "met_dallae" }, "set": ["met_dallae"], "start": "a", "nodes": {
+    "a": { "who": "dallae", "text": "발밑 조심! 거기 당근 자고 있어.", "next": "b" },
+    "b": { "who": "dallae", "text": "밭일은 힘들지 않아. 허리만 조금 아파.", "next": null }
+  } },
+  { "id": "dallae_tip", "npc": "dallae", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "dallae", "text": "도시락은 가게에서 팔아. 지칠 때 먹으면 하루 버는 셈!", "next": null }
+  } },
+  { "id": "yeoul_first", "npc": "yeoul", "when": { "notFlag": "met_yeoul" }, "set": ["met_yeoul"], "start": "a", "nodes": {
+    "a": { "who": "yeoul", "text": "등대가 꺼진 뒤로 밤배는 못 띄워. 네가 켜 준다며?", "next": "b" },
+    "b": { "who": "yeoul", "text": "짐 나르기는 품삯이 세. 대신 녹초가 되지.", "next": null }
+  } },
+  { "id": "yeoul_tip", "npc": "yeoul", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "yeoul", "text": "너울을 만나거든 전해 줘. 바다가 요즘 심심해한다고.", "next": null }
+  } },
+  { "id": "chadol_first", "npc": "chadol", "when": { "notFlag": "met_chadol" }, "set": ["met_chadol"], "start": "a", "nodes": {
+    "a": { "who": "chadol", "text": "없는 것 빼고 다 있는 차돌 가게! 물약은 세 병까지만.", "next": null }
+  } },
+  { "id": "chadol_tip", "npc": "chadol", "when": { "dayMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "chadol", "text": "공책은 일찍 살수록 이득이야. 장사꾼 말이지만 진짜로.", "next": null }
+  } },
+  { "id": "moram_tip", "npc": "moram", "when": { "dayMin": 1 }, "start": "a", "nodes": {
+    "a": { "who": "moram", "text": "하루에 한 가지면 된다. 배우든, 일하든, 굴에 가든.", "next": null }
+  } },
+  { "id": "moram_two", "npc": "moram", "when": { "winsMin": 2 }, "start": "a", "nodes": {
+    "a": { "who": "moram", "text": "벌써 불이 둘이구나. 네 할아버지도 못 하신 일이야.", "next": null }
+  } }
+]
